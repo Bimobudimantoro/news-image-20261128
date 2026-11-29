@@ -1,0 +1,8 @@
+fonts/
+out/
+out2/
+render.py
+layout.py
+system-prompt.txt
+transcripts.tar.gz
+__pycache__/
