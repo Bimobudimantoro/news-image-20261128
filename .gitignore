@@ -6,3 +6,6 @@ layout.py
 system-prompt.txt
 transcripts.tar.gz
 __pycache__/
+bundle-*.json
+bundle-*.err
+*.tar.gz
